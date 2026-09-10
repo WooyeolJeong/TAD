@@ -1,6 +1,6 @@
 # The Impossibility of Shared Density Forecasts and Their Repair by Error Feedback
 
-Data specification for the manuscript submitted to *Expert Systems with Applications*.
+Data specification for the manuscript named above.
 
 ## Sources
 
