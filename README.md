@@ -1,4 +1,4 @@
-# The Impossibility of Shared Density Forecasts and Their Repair by Error Feedback
+# One Density, Many Tasks: Why Error Feedback Repairs the Shared Forecast
 
 Data specification for the manuscript named above.
 
